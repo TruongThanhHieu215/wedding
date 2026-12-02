@@ -236,6 +236,8 @@ Fields the app doesn't know about are kept when saving, so the existing HTML app
 
 ## 7. Deploy to Netlify
 
+**Deploying for someone else? Start with [DEPLOY.md](DEPLOY.md)**, which lists every environment variable and which ones to ask the couple for.
+
 **From Git (recommended)**
 
 1. Push this folder to GitHub/GitLab.
